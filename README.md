@@ -24,7 +24,7 @@ assets/img/<product>/      لوجو وصور كل برنامج
 
 ## التحميل: GitHub أولاً و Google Drive بديل
 زرار 64 بت و 32 بت بيحمّل مباشرة من GitHub Releases:
-`https://github.com/oryn-tech/<shopflow|clinicflow>/releases/latest/download/<ShopFlow|ClinicFlow>-Setup-<x64|x86>.exe`
+`https://github.com/oryn-tech/<shopflow|clinicflow|centerflow>/releases/latest/download/<ShopFlow|ClinicFlow|CenterFlow>-Setup-<x64|x86>.exe`
 وتحته "رابط بديل: Google Drive".
 
 **إصدار جديد:** في الـ repository بتاع البرنامج اعمل Release جديد (مثلاً `v1.1.0`) وارفع الملفات **بنفس الأسماء بالظبط**

@@ -19,4 +19,10 @@
   <url><loc>https://oryn-tech.pages.dev/en/clinicflow/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://oryn-tech.pages.dev/clinicflow/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://oryn-tech.pages.dev/en/clinicflow/"/></url>
+  <url><loc>https://oryn-tech.pages.dev/centerflow/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oryn-tech.pages.dev/centerflow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oryn-tech.pages.dev/en/centerflow/"/></url>
+  <url><loc>https://oryn-tech.pages.dev/en/centerflow/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oryn-tech.pages.dev/centerflow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oryn-tech.pages.dev/en/centerflow/"/></url>
 </urlset>
