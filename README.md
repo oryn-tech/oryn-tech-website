@@ -9,6 +9,8 @@ shopflow/index.html        صفحة ShopFlow (عربي)      ← oryntech.com/sh
 en/shopflow/index.html     صفحة ShopFlow (English)   ← oryntech.com/en/shopflow/
 clinicflow/index.html      صفحة ClinicFlow (عربي)
 en/clinicflow/index.html   صفحة ClinicFlow (English)
+centerflow/index.html      صفحة CenterFlow (عربي)     (صور الإنجليزي: assets/img/centerflow/*-en.png)
+en/centerflow/index.html   صفحة CenterFlow (English)
 404.html  robots.txt  sitemap.xml
 assets/css/style.css       التصميم كله (بيشتغل RTL و LTR)
 assets/js/main.js          قائمة الموبايل + تكبير الصور + السنة
