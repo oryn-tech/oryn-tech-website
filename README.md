@@ -22,16 +22,16 @@ assets/img/<product>/      لوجو وصور كل برنامج
 |---|---|
 | `201117907911` و `+20 111 790 7911` | رقم الواتساب، لو اتغير |
 | `https://oryn-tech.pages.dev` | لو Cloudflare اداك اسم تاني غير `oryn-tech`، أو لما تشتري الدومين (`https://oryntech.com`) |
-| روابط Google Drive (قسم `id="download"` في صفحات البرامج) | لو رفعت إصدار جديد على Drive (رابط بديل لكل نسخة + الملف المضغوط بالنسختين) |
 
-## التحميل: GitHub أولاً و Google Drive بديل
-زرار 64 بت و 32 بت بيحمّل مباشرة من GitHub Releases:
-`https://github.com/oryn-tech/<shopflow|clinicflow|centerflow>/releases/latest/download/<ShopFlow|ClinicFlow|CenterFlow>-Setup-<x64|x86>.exe`
-وتحته "رابط بديل: Google Drive".
+## التحميل: GitHub Releases بس
+كل صفحة برنامج فيها نسختين بس: 64 بت و 32 بت، والزرار بيحمّل مباشرة من GitHub Releases:
+`https://github.com/oryn-tech/<shopflow|clinicflow>/releases/latest/download/<ShopFlow|ClinicFlow>-Setup-<x64|x86>.exe`
+(CenterFlow: `https://github.com/oryn-tech/centerflow/releases/latest/download/CenterFlow-1.0.0.exe` و `CenterFlow-1.0.0-x86.exe`).
+مفيش روابط Google Drive ولا ملف مضغوط.
 
 **إصدار جديد:** في الـ repository بتاع البرنامج اعمل Release جديد (مثلاً `v1.1.0`) وارفع الملفات **بنفس الأسماء بالظبط**
 (`ShopFlow-Setup-x64.exe` و `ShopFlow-Setup-x86.exe`). الموقع مش محتاج أي تعديل، لأن `latest` بيروح لآخر إصدار.
-ماتعلّمش على "Set as a pre-release". روابط Drive بس هي اللي محتاجة تتغير يدوياً لو رفعت ملفات جديدة هناك.
+ماتعلّمش على "Set as a pre-release". الأسهل: `installers\upload-release.ps1` بيستبدل الملفات على الإصدار.
 
 صور البرامج في `assets/img/<product>/`. صفحة ShopFlow العربي بتستخدم الصور العربي (`sales.png`) والإنجليزي بتستخدم `-en` (`sales-en.png`).
 

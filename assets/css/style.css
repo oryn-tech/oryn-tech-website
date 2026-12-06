@@ -185,10 +185,9 @@ p { margin: 0 0 1em; }
 .lightbox img { max-height: 92vh; border-radius: 8px; }
 
 /* ---------- downloads ---------- */
+.downloads { max-width: 760px; margin-inline: auto; }
 .downloads .card p { color: var(--muted); }
 .downloads .card .btn { margin-top: auto; }
-.downloads .alt-link { display: block; text-align: center; margin-top: 10px; font-size: .9rem; color: var(--muted); text-decoration: underline; }
-.downloads .alt-link:hover { color: var(--brand); }
 .note { text-align: center; color: var(--muted); margin: 24px auto 0; max-width: 760px; font-size: .95rem; }
 
 /* ---------- plans / faq / contact ---------- */
