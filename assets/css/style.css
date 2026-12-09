@@ -222,5 +222,44 @@ details p { margin: 10px 0 0; color: var(--muted); }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 16px; }
 .site-footer a { color: var(--muted); }
 
+/* ---------- YouTube video (thumbnail until clicked, see main.js) ---------- */
+.yt {
+  position: relative; display: block; max-width: 880px; margin-inline: auto; aspect-ratio: 16 / 9;
+  border-radius: var(--radius); overflow: hidden; background: #000; border: 1px solid var(--border); box-shadow: var(--shadow);
+}
+.yt img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s, filter .3s; }
+.yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.yt-play {
+  position: absolute; inset: 0; margin: auto; width: 84px; height: 60px; border-radius: 16px;
+  background: #ff0033; box-shadow: 0 8px 24px rgba(0, 0, 0, .35); transition: transform .15s;
+}
+.yt-play::after {
+  content: ""; position: absolute; inset: 0; margin: auto; width: 0; height: 0;
+  border-style: solid; border-width: 13px 0 13px 22px; border-color: transparent transparent transparent #fff;
+  transform: translateX(3px);
+}
+a.yt:hover img { transform: scale(1.02); filter: brightness(.9); }
+a.yt:hover .yt-play { transform: scale(1.08); }
+
+/* ---------- floating WhatsApp button (added by main.js) ---------- */
+.wa-float {
+  position: fixed; bottom: 20px; right: 20px; z-index: 40;
+  display: inline-flex; align-items: center; gap: 8px;
+  background: #25d366; color: #fff; font-weight: 700;
+  padding: 12px 18px 12px 14px; border-radius: 999px;
+  box-shadow: 0 6px 20px rgba(37, 211, 102, .45), 0 2px 6px rgba(0, 0, 0, .15);
+  transition: transform .15s, box-shadow .15s;
+  animation: wa-in .4s ease-out 1s both;
+}
+.wa-float:hover { text-decoration: none; transform: translateY(-2px) scale(1.03); box-shadow: 0 10px 26px rgba(37, 211, 102, .55); }
+.wa-float svg { flex: none; }
+@keyframes wa-in { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+@media (max-width: 600px) {
+  .wa-float { padding: 14px; bottom: 16px; right: 16px; }
+  .wa-float span { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .wa-float { animation: none; transition: none; } }
+@media print { .wa-float { display: none; } }
+
 /* English pages use the Latin stack first */
 html[lang="en"] body { font-family: "Inter", "Cairo", "Segoe UI", Arial, sans-serif; }
