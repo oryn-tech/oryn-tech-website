@@ -14,6 +14,7 @@
   --shop: #1d6cf2;         /* ShopFlow blue */
   --clinic: #0f9488;       /* ClinicFlow teal */
   --center: #d97706;       /* CenterFlow amber */
+  --case: #1e40af;         /* CaseFlow navy (gold accent in the logo) */
   --radius: 14px;
   --shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 8px 24px rgba(15, 23, 42, .06);
   --max: 1120px;
@@ -31,6 +32,7 @@
     --shop: #4f8bff;
     --clinic: #2dd4bf;
     --center: #fbbf24;
+    --case: #7aa2ff;
     --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
   }
 }
@@ -129,6 +131,7 @@ p { margin: 0 0 1em; }
 /* ---------- product cards ---------- */
 .grid { display: grid; gap: 20px; }
 .grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 .card {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
   padding: 24px; box-shadow: var(--shadow); display: flex; flex-direction: column;
@@ -149,6 +152,7 @@ p { margin: 0 0 1em; }
 .shop { --accent: var(--shop); }
 .clinic { --accent: var(--clinic); }
 .center { --accent: var(--center); }
+.case { --accent: var(--case); }
 
 /* ---------- features ---------- */
 .feature { padding: 22px; }

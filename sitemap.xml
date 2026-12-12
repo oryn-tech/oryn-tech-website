@@ -25,4 +25,10 @@
   <url><loc>https://oryn-tech.pages.dev/en/centerflow/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://oryn-tech.pages.dev/centerflow/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://oryn-tech.pages.dev/en/centerflow/"/></url>
+  <url><loc>https://oryn-tech.pages.dev/caseflow/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oryn-tech.pages.dev/caseflow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oryn-tech.pages.dev/en/caseflow/"/></url>
+  <url><loc>https://oryn-tech.pages.dev/en/caseflow/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oryn-tech.pages.dev/caseflow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oryn-tech.pages.dev/en/caseflow/"/></url>
 </urlset>
