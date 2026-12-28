@@ -31,4 +31,16 @@
   <url><loc>https://oryn-tech.pages.dev/en/caseflow/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://oryn-tech.pages.dev/caseflow/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://oryn-tech.pages.dev/en/caseflow/"/></url>
+  <url><loc>https://oryn-tech.pages.dev/websites/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oryn-tech.pages.dev/websites/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oryn-tech.pages.dev/en/websites/"/></url>
+  <url><loc>https://oryn-tech.pages.dev/en/websites/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oryn-tech.pages.dev/websites/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oryn-tech.pages.dev/en/websites/"/></url>
+  <url><loc>https://oryn-tech.pages.dev/mobile-apps/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oryn-tech.pages.dev/mobile-apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oryn-tech.pages.dev/en/mobile-apps/"/></url>
+  <url><loc>https://oryn-tech.pages.dev/en/mobile-apps/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oryn-tech.pages.dev/mobile-apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oryn-tech.pages.dev/en/mobile-apps/"/></url>
 </urlset>

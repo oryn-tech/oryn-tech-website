@@ -11,9 +11,14 @@ clinicflow/index.html      صفحة ClinicFlow (عربي)
 en/clinicflow/index.html   صفحة ClinicFlow (English)
 centerflow/index.html      صفحة CenterFlow (عربي)     (صور الإنجليزي: assets/img/centerflow/*-en.png)
 en/centerflow/index.html   صفحة CenterFlow (English)
+websites/  mobile-apps/     صفحات الخدمات (عربي)، والإنجليزي في en/websites/ و en/mobile-apps/
+privacy/  en/privacy/      صفحة الخصوصية (مطلوبة مع Meta Pixel)
 404.html  robots.txt  sitemap.xml
 assets/css/style.css       التصميم كله (بيشتغل RTL و LTR)
-assets/js/main.js          قائمة الموبايل + تكبير الصور + السنة
+assets/js/main.js          قائمة الموبايل + تكبير الصور + زرار واتساب + نموذج عرض السعر + "أرسل الرابط للكمبيوتر"
+assets/js/analytics.js     Meta Pixel و Google Analytics (الأرقام بتتكتب هنا بس)
+assets/img/icons.svg       كل الأيقونات
+assets/img/og-ar.png og-en.png   الصورة اللي بتظهر لما اللينك يتشارك
 assets/img/<product>/      لوجو وصور كل برنامج
 ```
 
@@ -22,6 +27,22 @@ assets/img/<product>/      لوجو وصور كل برنامج
 |---|---|
 | `201117907911` و `+20 111 790 7911` | رقم الواتساب، لو اتغير |
 | `https://oryn-tech.pages.dev` | لو Cloudflare اداك اسم تاني غير `oryn-tech`، أو لما تشتري الدومين (`https://oryntech.com`) |
+
+## تشغيل Meta Pixel و Google Analytics
+1. من Meta Events Manager اعمل Pixel (Dataset) للموقع وانسخ الـ ID (أرقام بس).
+2. في `assets/js/analytics.js` حطه في `META_PIXEL_ID`، ولو عندك GA4 حط `G-...` في `GA4_ID`، وبعدها push.
+3. جرّب من **Test Events** في Events Manager على الموقع المنشور (القياس مقفول على localhost).
+
+| الحدث | امتى |
+|---|---|
+| PageView | أي صفحة |
+| ViewContent | صفحة برنامج أو خدمة |
+| TrialDownload (مخصص) | الضغط على زرار تحميل، ومعاه `content_name` = اسم البرنامج |
+| SendToPC (مخصص) | زائر من الموبايل بعت رابط التحميل لنفسه |
+| Contact | الضغط على واتساب أو الإيميل |
+| Lead | نموذج عرض السعر فتح واتساب |
+
+اللي العميل بيكتبه في النموذج مش بيتبعت لـ Meta ولا Google. الشراء (Purchase) بيحصل بره الموقع فمش متسجل هنا.
 
 ## التحميل: GitHub Releases بس
 كل صفحة برنامج فيها نسختين بس: 64 بت و 32 بت، والزرار بيحمّل مباشرة من GitHub Releases:
