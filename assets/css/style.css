@@ -331,6 +331,12 @@ html { scroll-padding-top: 76px; }
 .service .checks { margin-bottom: 18px; }
 .service .more { margin-top: auto; font-weight: 700; padding-block: 8px; }
 .programs { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+/* wide screens: three programs, then two centred under them */
+@media (min-width: 1000px) {
+  .programs { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .programs > .program { grid-column: span 2; }
+  .programs > .program:nth-child(4) { grid-column: 2 / span 2; }
+}
 .program { padding: 0; overflow: hidden; }
 .program .pic { display: block; aspect-ratio: 16 / 8; overflow: hidden; background: var(--surface-2); border-bottom: 1px solid var(--border); }
 .program .pic img { width: 100%; }
