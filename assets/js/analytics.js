@@ -14,7 +14,7 @@
   // What the visitor types in the quote form is never sent.
   var PAGES = {
     shopflow: ['ShopFlow', 'program'], clinicflow: ['ClinicFlow', 'program'],
-    centerflow: ['CenterFlow', 'program'], caseflow: ['CaseFlow', 'program'],
+    centerflow: ['CenterFlow', 'program'], caseflow: ['CaseFlow', 'program'], pharmaflow: ['PharmaFlow Plus', 'program'],
     websites: ['Websites', 'service'], 'mobile-apps': ['Mobile apps', 'service']
   };
   var STANDARD = { ViewContent: 1, Contact: 1, Lead: 1 };

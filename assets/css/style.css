@@ -16,6 +16,7 @@
   --shop: #1d6cf2;         /* ShopFlow blue */
   --clinic: #0f9488;       /* ClinicFlow teal */
   --center: #d97706;       /* CenterFlow amber */
+  --pharma: #0f766e;       /* PharmaFlow green */
   --case: #1e40af;         /* CaseFlow navy (gold accent in the logo) */
   --radius: 14px;
   --shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 8px 24px rgba(15, 23, 42, .06);
@@ -36,6 +37,7 @@
     --shop: #4f8bff;
     --clinic: #2dd4bf;
     --center: #fbbf24;
+    --pharma: #5eead4;
     --case: #7aa2ff;
     --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
   }
@@ -158,8 +160,9 @@ p { margin: 0 0 1em; }
 .clinic { --accent: var(--clinic); }
 .center { --accent: var(--center); }
 .case { --accent: var(--case); }
+.pharma { --accent: var(--pharma); }
 /* solid bands on the program pages, dark enough for white text */
-body.shop { --band: #1d4fd0; } body.clinic { --band: #0b6b62; } body.center { --band: #9a4d04; } body.case { --band: #1e3a8a; }
+body.shop { --band: #1d4fd0; } body.clinic { --band: #0b6b62; } body.center { --band: #9a4d04; } body.case { --band: #1e3a8a; } body.pharma { --band: #115e59; }
 
 /* ---------- features ---------- */
 .feature { padding: 22px; }
@@ -399,7 +402,7 @@ html[lang="en"] body { font-family: "Inter", "Cairo", "Segoe UI", Arial, sans-se
 .checks li { display: grid; grid-template-columns: auto minmax(0, 1fr); }
 .tour figure { margin: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
 .zoom img { display: block; width: 100%; height: auto; cursor: zoom-in; }
-body.shop .points .i, body.clinic .points .i, body.center .points .i, body.case .points .i { color: var(--accent); }
+body.shop .points .i, body.clinic .points .i, body.center .points .i, body.case .points .i, body.pharma .points .i { color: var(--accent); }
 .shots { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px; }
 .program .pic { aspect-ratio: 16 / 9; }
 .lightbox img { height: auto; }

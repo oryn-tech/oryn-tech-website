@@ -55,8 +55,8 @@
   // Floating WhatsApp button on every page. The pre-filled message names the product of the page
   // (/shopflow/, /clinicflow/, /centerflow/, /caseflow/) in the page's language.
   var ar = document.documentElement.lang !== 'en';
-  var m = location.pathname.match(/\/(shopflow|clinicflow|centerflow|caseflow)\//);
-  var product = m ? { shopflow: 'ShopFlow', clinicflow: 'ClinicFlow', centerflow: 'CenterFlow', caseflow: 'CaseFlow' }[m[1]] : null;
+  var m = location.pathname.match(/\/(shopflow|clinicflow|centerflow|caseflow|pharmaflow)\//);
+  var product = m ? { shopflow: 'ShopFlow', clinicflow: 'ClinicFlow', centerflow: 'CenterFlow', caseflow: 'CaseFlow', pharmaflow: 'PharmaFlow Plus' }[m[1]] : null;
   var text = ar
     ? 'مرحباً، أريد الاستفسار عن ' + (product || 'خدمات ORYN')
     : "Hi, I'd like to know more about " + (product || 'ORYN services');

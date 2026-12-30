@@ -11,6 +11,7 @@ clinicflow/index.html      صفحة ClinicFlow (عربي)
 en/clinicflow/index.html   صفحة ClinicFlow (English)
 centerflow/index.html      صفحة CenterFlow (عربي)     (صور الإنجليزي: assets/img/centerflow/*-en.png)
 en/centerflow/index.html   صفحة CenterFlow (English)
+pharmaflow/  en/pharmaflow/  صفحة PharmaFlow Plus (التحميل من oryn-tech/pharmaflowplus)
 websites/  mobile-apps/     صفحات الخدمات (عربي)، والإنجليزي في en/websites/ و en/mobile-apps/
 privacy/  en/privacy/      صفحة الخصوصية (مطلوبة مع Meta Pixel)
 404.html  robots.txt  sitemap.xml

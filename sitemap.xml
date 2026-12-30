@@ -43,4 +43,10 @@
   <url><loc>https://oryn-tech.pages.dev/en/mobile-apps/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://oryn-tech.pages.dev/mobile-apps/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://oryn-tech.pages.dev/en/mobile-apps/"/></url>
+  <url><loc>https://oryn-tech.pages.dev/pharmaflow/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oryn-tech.pages.dev/pharmaflow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oryn-tech.pages.dev/en/pharmaflow/"/></url>
+  <url><loc>https://oryn-tech.pages.dev/en/pharmaflow/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oryn-tech.pages.dev/pharmaflow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oryn-tech.pages.dev/en/pharmaflow/"/></url>
 </urlset>
