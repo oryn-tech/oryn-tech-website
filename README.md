@@ -48,7 +48,7 @@ assets/img/<product>/      لوجو وصور كل برنامج
 ## التحميل: GitHub Releases بس
 كل صفحة برنامج فيها نسخة 64 بت بس، والزرار بيحمّل مباشرة من GitHub Releases. اللي جهازه 32 بت بيلاقي كارت "تواصل معنا وهنثبّت لك البرنامج" (واتساب):
 `https://github.com/oryn-tech/<shopflow|clinicflow>/releases/latest/download/<ShopFlow|ClinicFlow>-Setup-x64.exe`
-(CenterFlow: `https://github.com/oryn-tech/centerflow/releases/latest/download/CenterFlow-1.0.0.exe`).
+(CenterFlow: `https://github.com/oryn-tech/centerflow/releases/latest/download/CenterFlow-Setup-x64.exe`).
 مفيش روابط Google Drive ولا ملف مضغوط.
 
 **إصدار جديد:** في الـ repository بتاع البرنامج اعمل Release جديد (مثلاً `v1.1.0`) وارفع الملفات **بنفس الأسماء بالظبط**
