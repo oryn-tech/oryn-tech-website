@@ -7,7 +7,7 @@
   // Events sent to both services:
   //   PageView        every page
   //   ViewContent     a program page or a service page (content_name says which one)
-  //   TrialDownload   click on a trial download button (content_name = program, version = x64 / x86)
+  //   TrialDownload   click on a trial download button (content_name = program)
   //   SendToPC        phone visitor sends the download link to their computer
   //   Contact         click on a WhatsApp / e-mail link
   //   Lead            the quote form opened WhatsApp with a ready message
@@ -63,7 +63,7 @@
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var href = a.href;
-    if (/github\.com\/oryn-tech\/.+\.exe$/i.test(href)) track('TrialDownload', { version: /x86/i.test(href) ? 'x86' : 'x64' });
+    if (/github\.com\/oryn-tech\/.+\.exe$/i.test(href)) track('TrialDownload', { version: 'x64' });
     else if (a.hasAttribute('data-send-pc')) track('SendToPC');
     else if (/^https:\/\/wa\.me\/\d/.test(href)) track('Contact', { method: 'whatsapp' });
     else if (/^mailto:/.test(href)) track('Contact', { method: 'email' });

@@ -46,13 +46,13 @@ assets/img/<product>/      لوجو وصور كل برنامج
 اللي العميل بيكتبه في النموذج مش بيتبعت لـ Meta ولا Google. الشراء (Purchase) بيحصل بره الموقع فمش متسجل هنا.
 
 ## التحميل: GitHub Releases بس
-كل صفحة برنامج فيها نسختين بس: 64 بت و 32 بت، والزرار بيحمّل مباشرة من GitHub Releases:
-`https://github.com/oryn-tech/<shopflow|clinicflow>/releases/latest/download/<ShopFlow|ClinicFlow>-Setup-<x64|x86>.exe`
-(CenterFlow: `https://github.com/oryn-tech/centerflow/releases/latest/download/CenterFlow-1.0.0.exe` و `CenterFlow-1.0.0-x86.exe`).
+كل صفحة برنامج فيها نسخة 64 بت بس، والزرار بيحمّل مباشرة من GitHub Releases. اللي جهازه 32 بت بيلاقي كارت "تواصل معنا وهنثبّت لك البرنامج" (واتساب):
+`https://github.com/oryn-tech/<shopflow|clinicflow>/releases/latest/download/<ShopFlow|ClinicFlow>-Setup-x64.exe`
+(CenterFlow: `https://github.com/oryn-tech/centerflow/releases/latest/download/CenterFlow-1.0.0.exe`).
 مفيش روابط Google Drive ولا ملف مضغوط.
 
 **إصدار جديد:** في الـ repository بتاع البرنامج اعمل Release جديد (مثلاً `v1.1.0`) وارفع الملفات **بنفس الأسماء بالظبط**
-(`ShopFlow-Setup-x64.exe` و `ShopFlow-Setup-x86.exe`). الموقع مش محتاج أي تعديل، لأن `latest` بيروح لآخر إصدار.
+(`ShopFlow-Setup-x64.exe`). الموقع مش محتاج أي تعديل، لأن `latest` بيروح لآخر إصدار.
 ماتعلّمش على "Set as a pre-release". الأسهل: `installers\upload-release.ps1` بيستبدل الملفات على الإصدار.
 
 صور البرامج في `assets/img/<product>/`. صفحة ShopFlow العربي بتستخدم الصور العربي (`sales.png`) والإنجليزي بتستخدم `-en` (`sales-en.png`).
