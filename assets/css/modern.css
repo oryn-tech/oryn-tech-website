@@ -1,0 +1,169 @@
+/* ORYN Tech - the modern look. Loaded after style.css, only on the pages that link it.
+   To undo it on a page: remove its modern.css and modern.js lines. */
+
+:root {
+  --radius: 20px;
+  --deep: #0d1f6e;       /* the dark end of the blue bands */
+  --glow-1: #3b82f6;
+  --glow-2: #7c3aed;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
+/* each program in its own colour; light enough to glow, dark enough for white text */
+body.shop { --deep: #0c2a78; --glow-1: #2f86ff; --glow-2: #5b4bea; --end: #2347c9; }
+body.pharma { --deep: #06332f; --glow-1: #0f8073; --glow-2: #0b6a4c; --end: #0d5a48; }
+body.clinic { --deep: #053b37; --glow-1: #0d8478; --glow-2: #0d6a86; --end: #0b5c70; }
+body.center { --deep: #552703; --glow-1: #b65c05; --glow-2: #a8341c; --end: #8a3a0c; }
+body.case { --deep: #0f1f52; --glow-1: #2f5bd0; --glow-2: #4c3cb0; --end: #26409c; }
+
+/* ---------- glass menu bar ---------- */
+.site-header {
+  background: color-mix(in srgb, var(--surface) 74%, transparent);
+  -webkit-backdrop-filter: saturate(180%) blur(16px);
+  backdrop-filter: saturate(180%) blur(16px);
+  border-bottom-color: color-mix(in srgb, var(--border) 70%, transparent);
+}
+.nav-links a { transition: background-color .2s, color .2s; }
+
+/* ---------- blue bands: a slow moving light behind the text ---------- */
+.hero, .p-hero, .cta-band { position: relative; isolation: isolate; overflow: clip; }
+.hero { background: linear-gradient(125deg, var(--deep), #1f4fe0 62%, #2b46d6); }
+.p-hero { background: linear-gradient(125deg, var(--deep), var(--band) 62%, var(--end)); }
+.cta-band { background: linear-gradient(125deg, var(--deep), var(--band, #1f4fe0) 70%); padding-block: 56px; }
+.hero::before, .p-hero::before, .cta-band::before {
+  content: ""; position: absolute; z-index: -1; inset: -30%; pointer-events: none;
+  background:
+    radial-gradient(closest-side, color-mix(in srgb, var(--glow-1) 55%, transparent), transparent) 12% 18% / 46% 62% no-repeat,
+    radial-gradient(closest-side, color-mix(in srgb, var(--glow-2) 60%, transparent), transparent) 82% 78% / 52% 66% no-repeat;
+  animation: drift 24s ease-in-out infinite alternate;
+}
+/* fine dots that fade out to the bottom */
+.hero::after, .p-hero::after {
+  content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+  background: radial-gradient(rgba(255, 255, 255, .2) 1px, transparent 1.5px) 0 0 / 26px 26px;
+  -webkit-mask-image: linear-gradient(#000, transparent 85%);
+  mask-image: linear-gradient(#000, transparent 85%);
+}
+@keyframes drift {
+  from { transform: translate3d(-4%, -3%, 0) scale(1); }
+  to { transform: translate3d(5%, 4%, 0) scale(1.12); }
+}
+
+/* the pictures at the top follow the mouse a little (modern.js sets --mx and --my, from -1 to 1) */
+.stage .win { transform: translate3d(calc(var(--mx, 0) * var(--far, 4px)), calc(var(--my, 0) * var(--far, 4px)), 0); transition: transform .35s ease-out; }
+.stage .w-prog { --far: -6px; }
+.stage .w-web { --far: 7px; }
+.stage .w-phone { --far: 15px; }
+.p-hero .shot { border-radius: 16px; transform: perspective(1400px) rotateY(calc(var(--mx, 0) * 3deg)) rotateX(calc(var(--my, 0) * -3deg)); transition: transform .35s ease-out; }
+
+/* ---------- buttons and cards ---------- */
+.btn { border-radius: 12px; transition: transform .2s var(--ease), box-shadow .2s, background-color .2s, border-color .2s; }
+.btn:active { transform: translateY(0) scale(.98); }
+@media (hover: hover) {
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px color-mix(in srgb, var(--accent, var(--brand)) 28%, transparent); }
+  .hero .btn:hover, .p-hero .btn:hover, .cta-band .btn:hover { box-shadow: 0 10px 26px rgba(4, 14, 50, .35); }
+  .hero .btn-ghost:hover, .p-hero .btn-ghost:hover { background: rgba(255, 255, 255, .12); }
+}
+
+.card, .points > div, .tour figure, .shots figure, details {
+  transition: transform .3s var(--ease), box-shadow .3s, border-color .3s;
+}
+@media (hover: hover) {
+  .service:hover, .program:hover, .plans .grid > .card:hover, .downloads .card:hover, .contact-item:hover, .points > div:hover, .shots figure:hover {
+    transform: translateY(-5px);
+    border-color: color-mix(in srgb, var(--accent, var(--brand)) 55%, var(--border));
+    box-shadow: 0 18px 44px color-mix(in srgb, var(--accent, var(--brand)) 20%, transparent);
+  }
+  .program .pic img { transition: transform .6s var(--ease); }
+  .program:hover .pic img { transform: scale(1.04); }
+}
+.service .ico { background: linear-gradient(135deg, #2f6bff, #6a3df0); }
+.section.alt { background: linear-gradient(180deg, var(--surface-2), color-mix(in srgb, var(--surface-2) 45%, var(--bg))); }
+
+/* ---------- bento: features in boxes ---------- */
+.points { gap: 16px; }
+.points > div {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px;
+  grid-template-columns: 46px minmax(0, 1fr); box-shadow: 0 1px 2px rgba(15, 23, 42, .05);
+}
+.points > div > .i {
+  width: 46px; height: 46px; padding: 10px; margin: 0; border-radius: 13px;
+  background: color-mix(in srgb, var(--accent, var(--brand)) 12%, transparent);
+}
+@media (min-width: 1000px) {
+  /* home: 8 boxes on 4 columns, four of them double width, so the three rows are full */
+  #why .points { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  #why .points > div { grid-template-columns: minmax(0, 1fr); align-content: start; padding: 26px; }
+  #why .points > div:is(:nth-child(1), :nth-child(6), :nth-child(7), :nth-child(8)) { grid-column: span 2; }
+
+  /* home: ShopFlow wide with one beside it, then the other three */
+  .programs > .program, .programs > .program:nth-child(4) { grid-column: span 2; }
+  .programs > .program:first-child { grid-column: span 4; flex-direction: row; }
+  .programs > .program:first-child .pic { flex: 1 1 56%; aspect-ratio: auto; border-bottom: 0; border-inline-end: 1px solid var(--border); }
+  .programs > .program:first-child .pic img { height: 100%; object-fit: cover; object-position: top left; }
+  html[lang="en"] .programs > .program:first-child .pic img { object-position: top right; }
+  .programs > .program:first-child .body { flex: 1 1 44%; }
+}
+#why .points > div:first-child {
+  background: linear-gradient(125deg, var(--deep), #1f4fe0 75%, #4b3fe0); border-color: transparent; color: #fff;
+}
+#why .points > div:first-child p { color: #dbe6ff; }
+#why .points > div:first-child > .i { background: rgba(255, 255, 255, .16); color: #fff; }
+
+/* ---------- the four steps ---------- */
+.steps li { border-top: 0; padding-top: 0; position: relative; }
+.steps li::before {
+  width: 52px; height: 52px; display: grid; place-items: center; border-radius: 16px; margin-bottom: 14px;
+  font-size: 1.4rem; color: #fff; background: linear-gradient(135deg, #2f6bff, #6a3df0);
+}
+@media (min-width: 1000px) {
+  .steps li:not(:last-child)::after {
+    content: ""; position: absolute; top: 26px; inset-inline: 66px -14px; height: 2px;
+    background: linear-gradient(90deg, var(--border), color-mix(in srgb, var(--brand) 45%, var(--border)), var(--border));
+  }
+}
+
+/* ---------- questions ---------- */
+details { border-radius: 16px; }
+details[open] { border-color: color-mix(in srgb, var(--accent, var(--brand)) 50%, var(--border)); }
+details summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; list-style: none; }
+details summary::-webkit-details-marker { display: none; }
+details summary::after { content: "+"; flex: none; font-size: 1.5rem; line-height: 1; font-weight: 600; color: var(--accent, var(--brand)); transition: transform .25s; }
+details[open] summary::after { transform: rotate(45deg); }
+
+/* ---------- program page on a computer: the picture stays while the text moves (modern.js builds it) ---------- */
+.tour-stage { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(32px, 4vw, 56px); align-items: start; }
+.tour-pin { position: sticky; top: max(88px, calc(50vh - 160px)); aspect-ratio: 1600 / 950; }
+.tour-pin figure {
+  position: absolute; inset: 0; margin: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--surface);
+  box-shadow: 0 24px 60px color-mix(in srgb, var(--accent) 18%, transparent);
+  opacity: 0; visibility: hidden; transform: translateY(18px) scale(.985); z-index: 0;
+  transition: opacity 0s .4s, transform 0s .4s, visibility 0s .4s; /* the old picture waits until the new one covers it */
+}
+.tour-pin figure.on { opacity: 1; visibility: visible; transform: none; z-index: 1; transition: opacity .4s, transform .5s var(--ease), visibility 0s; }
+.tour-pin img { height: 100%; object-fit: cover; object-position: top; }
+.tour-steps > .tour, .tour-steps > .tour:nth-of-type(odd) {
+  display: flex; align-items: center; min-height: 420px; margin: 0; padding-inline-start: 24px;
+  border-inline-start: 3px solid var(--border); transition: border-color .3s;
+}
+.tour-steps > .tour > div { opacity: .5; transition: opacity .3s; }
+.tour-steps > .tour.on { border-color: var(--accent); }
+.tour-steps > .tour.on > div { opacity: 1; }
+
+/* ---------- appear while scrolling (modern.js adds these classes, only to what is still below the screen) ---------- */
+.rise { opacity: 0; translate: 0 26px; }
+.rise.in { opacity: 1; translate: 0 0; transition: opacity .6s var(--ease) var(--wait, 0s), translate .6s var(--ease) var(--wait, 0s); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero::before, .p-hero::before, .cta-band::before { animation: none; }
+  .btn, .card, .points > div, .shots figure, .program .pic img, .tour-pin figure, .tour-pin figure.on, .stage .win, .p-hero .shot, details summary::after { transition: none; }
+  .btn:hover, .card:hover, .points > div:hover, .shots figure:hover, .program:hover .pic img { transform: none !important; }
+  .rise { opacity: 1; translate: none; }
+}
+@media print { .rise { opacity: 1; translate: none; } }
+
+/* laptops: the WhatsApp button stays in the margin, off the text */
+@media (min-width: 1000px) {
+  .wa-float { right: 8px; padding: 10px 14px 10px 11px; gap: 6px; font-size: .95rem; }
+  .wa-float svg { width: 24px; height: 24px; }
+}
